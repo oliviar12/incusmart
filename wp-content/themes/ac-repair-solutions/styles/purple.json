@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "title": "Purple",
+  "settings": {
+    "color": {
+      "palette": [
+  { "color": "#7C3AED", "name": "Primary", "slug": "primary" },
+  { "color": "#1E1B4B", "name": "Secondary", "slug": "secondary" },
+  { "color": "#1E1B4B99", "name": "Tertiary", "slug": "tertiary" },
+  { "color": "#312E81", "name": "Icon Bg", "slug": "icon-bg" },
+  { "color": "#ffffff", "name": "Base", "slug": "base" },
+  { "color": "#000000", "name": "Contrast", "slug": "contrast" },
+  { "color": "#7C3AED", "name": "Link Color", "slug": "link-color" }
+]
+    }
+  }
+}
